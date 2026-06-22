@@ -50,8 +50,8 @@ Expected under bug conditions: full `ApplicationContext` startup fails (circular
 
 Recommended workflow for maintainers:
 
-- branch `boot-4.0.6` -> passing baseline
-- branch `boot-4.1.0` -> failing regression
+- branch `main` -> passing baseline
+- branch `v4.1.0` -> failing regression
 
 The only meaningful code delta should be Spring Boot version.
 

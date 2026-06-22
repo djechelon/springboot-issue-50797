@@ -1,0 +1,12 @@
+pluginManagement {
+	repositories {
+		gradlePluginPortal()
+		mavenCentral()
+	}
+	plugins {
+		id 'org.springframework.boot' version "${springBootVersion}"
+	}
+}
+
+rootProject.name = 'springboot-issue-50797'
+
